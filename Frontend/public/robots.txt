@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+
+# Disallow private/auth pages
+Disallow: /dashboard
+Disallow: /onboarding
+Disallow: /settings
+Disallow: /billing
+Disallow: /signin
+Disallow: /verify-email
+
+# Sitemap
+Sitemap: https://zenith44.com/sitemap.xml
+
+# Important public pages
+Allow: /
+Allow: /pricing
+Allow: /about
+Allow: /contact
+Allow: /blog
+Allow: /guide
+Allow: /reddit-lead-generation
+Allow: /b2b-saas-reddit-lead-generation
+Allow: /startup-reddit-lead-generation
+Allow: /best-subreddits-for-lead-generation
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1

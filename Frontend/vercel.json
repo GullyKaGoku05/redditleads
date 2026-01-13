@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/sitemap.xml", "dest": "/sitemap.xml" },
+    { "src": "/robots.txt", "dest": "/robots.txt" },
+    { "src": "/google6636585902780b37.html", "dest": "/google6636585902780b37.html" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
